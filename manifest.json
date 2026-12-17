@@ -1,0 +1,27 @@
+{
+  "name": "カテイゲンゴ｜家庭の言葉と日本語支援の記録",
+  "short_name": "カテイゲンゴ",
+  "description": "二つ以上の言葉の中で育つ子どもたちについて、だれと何語で話すか、どの言葉がいちばん楽か、教科の言葉はどこまでかを記録します。言葉ごとの強みが見える図、支援の手立ての候補、通訳や翻訳プリントが必要な家庭の一覧、名前の出ない集計つき。国籍は聞か",
+  "id": "/katei-gengo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
